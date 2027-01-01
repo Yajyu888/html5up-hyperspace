@@ -1,0 +1,146 @@
+(function () {
+  'use strict';
+
+  const header = document.getElementById('header');
+  const navToggle = document.getElementById('navToggle');
+  const siteNav = document.getElementById('siteNav');
+  const navLinks = Array.from(document.querySelectorAll('.nav-link'));
+  const sections = navLinks
+    .map((link) => document.querySelector(link.getAttribute('href')))
+    .filter(Boolean);
+
+  // Mobile navigation toggle
+  if (navToggle && siteNav) {
+    navToggle.addEventListener('click', () => {
+      const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!expanded));
+      siteNav.classList.toggle('is-open', !expanded);
+    });
+
+    navLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        navToggle.setAttribute('aria-expanded', 'false');
+        siteNav.classList.remove('is-open');
+      });
+    });
+  }
+
+  // Header scroll state & active nav link spy
+  function updateScrollState() {
+    if (header) {
+      header.classList.toggle('is-scrolled', window.scrollY > 12);
+    }
+
+    const scrollPos = window.scrollY + 140;
+    let activeId = sections[0] ? sections[0].id : '';
+
+    for (const section of sections) {
+      if (section.offsetTop <= scrollPos) {
+        activeId = section.id;
+      }
+    }
+
+    navLinks.forEach((link) => {
+      const isMatch = link.getAttribute('href') === `#${activeId}`;
+      link.classList.toggle('is-active', isMatch);
+    });
+  }
+
+  window.addEventListener('scroll', updateScrollState, { passive: true });
+  updateScrollState();
+
+  // Portfolio category filter
+  const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
+  const workCards = Array.from(document.querySelectorAll('.work-card'));
+
+  filterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const filter = btn.dataset.filter;
+      filterBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+
+      workCards.forEach((card) => {
+        const matches = filter === 'all' || card.dataset.category === filter;
+        card.classList.toggle('is-hidden', !matches);
+      });
+    });
+  });
+
+  // Lightbox modal for both hero showcase cards and portfolio cards
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxTitle = document.getElementById('lightboxTitle');
+  const lightboxCounter = document.getElementById('lightboxCounter');
+  const lightboxPrev = document.getElementById('lightboxPrev');
+  const lightboxNext = document.getElementById('lightboxNext');
+
+  let galleryItems = [];
+  let currentIndex = 0;
+
+  function collectVisiblePortfolioItems() {
+    return Array.from(
+      document.querySelectorAll('.work-card:not(.is-hidden) .work-card-btn')
+    ).map((el) => ({
+      src: el.dataset.lightboxSrc,
+      title: el.dataset.lightboxTitle || '',
+      cat: el.dataset.lightboxCat || '',
+    }));
+  }
+
+  function renderLightbox(index) {
+    if (!galleryItems.length) return;
+    currentIndex = (index + galleryItems.length) % galleryItems.length;
+    const item = galleryItems[currentIndex];
+    lightboxImg.src = item.src;
+    lightboxImg.alt = item.title;
+    lightboxTitle.textContent = item.title;
+    lightboxCounter.textContent = `${item.cat}  ·  ${currentIndex + 1} / ${galleryItems.length}`;
+  }
+
+  function openLightbox(src, title, cat) {
+    galleryItems = collectVisiblePortfolioItems();
+    const foundIdx = galleryItems.findIndex((item) => item.src === src);
+    if (foundIdx === -1) {
+      galleryItems = [{ src, title, cat }];
+      renderLightbox(0);
+    } else {
+      renderLightbox(foundIdx);
+    }
+    lightbox.classList.add('is-open');
+    lightbox.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    lightbox.classList.remove('is-open');
+    lightbox.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('[data-lightbox-src]').forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+      openLightbox(
+        trigger.dataset.lightboxSrc,
+        trigger.dataset.lightboxTitle || '',
+        trigger.dataset.lightboxCat || ''
+      );
+    });
+  });
+
+  document.querySelectorAll('[data-lightbox-close]').forEach((el) => {
+    el.addEventListener('click', closeLightbox);
+  });
+
+  if (lightboxPrev) {
+    lightboxPrev.addEventListener('click', () => renderLightbox(currentIndex - 1));
+  }
+  if (lightboxNext) {
+    lightboxNext.addEventListener('click', () => renderLightbox(currentIndex + 1));
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (!lightbox.classList.contains('is-open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') renderLightbox(currentIndex - 1);
+    if (e.key === 'ArrowRight') renderLightbox(currentIndex + 1);
+  });
+})();
