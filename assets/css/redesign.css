@@ -283,17 +283,38 @@ ul {
   transform: translateY(2px);
 }
 
-/* Staggered Showcase Grid */
+/* Staggered Showcase Carousel */
+.hero-showcase-wrap {
+  position: relative;
+  min-width: 0;
+  width: 100%;
+}
+
 .hero-showcase {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(150px, 1fr)) minmax(105px, 0.72fr);
+  display: flex;
+  align-items: flex-start;
   gap: clamp(14px, 1.5vw, 22px);
-  align-items: start;
-  padding-right: 0;
-  margin-right: -28px;
+  overflow-x: auto;
+  overflow-y: visible;
+  padding: 16px clamp(24px, 3vw, 44px) 32px 6px;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  cursor: grab;
+  user-select: none;
+}
+
+.hero-showcase::-webkit-scrollbar {
+  display: none;
+}
+
+.hero-showcase.is-dragging {
+  cursor: grabbing;
+  scroll-behavior: auto;
 }
 
 .showcase-col {
+  flex: 0 0 clamp(168px, 14.5vw, 204px);
   display: flex;
   flex-direction: column;
   gap: clamp(14px, 1.5vw, 22px);
@@ -303,8 +324,41 @@ ul {
   margin-top: 36px;
 }
 
-.showcase-col--peek {
-  margin-top: 36px;
+.showcase-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 4;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(31, 32, 30, 0.12);
+  background: rgba(251, 250, 247, 0.92);
+  backdrop-filter: blur(8px);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(26, 26, 23, 0.12);
+  transition: opacity 0.22s ease, transform 0.22s ease, background 0.22s ease;
+}
+
+.showcase-arrow:hover {
+  background: #ffffff;
+  transform: translateY(-50%) scale(1.06);
+}
+
+.showcase-arrow--prev {
+  left: 12px;
+}
+
+.showcase-arrow--next {
+  right: 16px;
+}
+
+.showcase-arrow.is-hidden {
+  opacity: 0;
+  pointer-events: none;
 }
 
 .showcase-card {
@@ -879,12 +933,11 @@ ul {
   }
 
   .hero-showcase {
-    margin-right: 0;
-    grid-template-columns: repeat(4, 1fr);
+    padding: 12px 24px 24px 2px;
   }
 
-  .showcase-col--peek {
-    display: none;
+  .showcase-col {
+    flex: 0 0 clamp(150px, 24vw, 190px);
   }
 
   .explore-link {
@@ -931,12 +984,17 @@ ul {
     gap: 16px;
   }
 
-  .hero-showcase {
-    grid-template-columns: repeat(2, 1fr);
+  .showcase-col {
+    flex: 0 0 156px;
   }
 
   .showcase-col--offset {
-    margin-top: 20px;
+    margin-top: 22px;
+  }
+
+  .showcase-arrow {
+    width: 34px;
+    height: 34px;
   }
 
   .services-grid {

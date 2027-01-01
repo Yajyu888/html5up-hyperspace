@@ -1,882 +1,751 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Yajyu Manandhar — 3D Character Artist</title>
-    <meta
-      name="description"
-      content="Art of Yajyu — 3D Character Artist. Projects, ideas, and work in progress by Yajyu Manandhar."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
-    <link rel="stylesheet" href="assets/css/redesign.css" />
-  </head>
-  <body>
-    <!-- Top Navigation -->
-    <header class="site-header" id="header">
-      <div class="header-inner">
-        <a href="#intro" class="brand">Yajyu Manandhar</a>
 
-        <button
-          class="nav-toggle"
-          id="navToggle"
-          aria-label="Toggle navigation"
-          aria-expanded="false"
-        >
-          <span></span>
-          <span></span>
-        </button>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yajyu Manandhar — 3D Character Artist</title>
+  <meta name="description"
+    content="Art of Yajyu — 3D Character Artist. Projects, ideas, and work in progress by Yajyu Manandhar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
+  <link rel="stylesheet" href="assets/css/redesign.css" />
+</head>
 
-        <nav class="site-nav" id="siteNav" aria-label="Primary">
-          <ul>
-            <li><a href="#intro" class="nav-link is-active">Home</a></li>
-            <li><a href="#work" class="nav-link">Portfolio</a></li>
-            <li><a href="#one" class="nav-link">What I Do</a></li>
-            <li><a href="#two" class="nav-link">Who I Am</a></li>
-            <li><a href="#contact" class="nav-link">Contact</a></li>
-          </ul>
-        </nav>
+<body>
+  <!-- Top Navigation -->
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a href="#intro" class="brand">Yajyu Manandhar</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <ul>
+          <li><a href="#intro" class="nav-link is-active">Home</a></li>
+          <li><a href="#work" class="nav-link">Portfolio</a></li>
+          <li><a href="#one" class="nav-link">What I Do</a></li>
+          <li><a href="#two" class="nav-link">Who I Am</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="intro" class="hero">
+      <div class="hero-stage">
+        <div class="hero-copy">
+          <h1 class="hero-title">Yajyu Manandhar</h1>
+          <p class="hero-role">Artist</p>
+          <p class="hero-tagline">I create interactive experiences, combining artistic craft with real-time technology.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn-primary">
+              <span>View Work</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m13 6 6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+
+          <a href="#work" class="explore-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 5v14" />
+              <path d="m18 13-6 6-6-6" />
+            </svg>
+            <span>Explore</span>
+          </a>
+        </div>
+
+        <!-- Staggered Editorial Showcase Carousel -->
+        <div class="hero-showcase-wrap">
+          <button type="button" class="showcase-arrow showcase-arrow--prev" id="showcasePrev"
+            aria-label="Scroll artworks left">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m15 18-6-6 6-6" />
+            </svg>
+          </button>
+
+          <div class="hero-showcase" id="heroShowcase" aria-label="Featured 3D artworks — swipe or drag to explore">
+            <div class="showcase-col showcase-col--tall">
+              <button type="button" class="showcase-card showcase-card--tall" data-lightbox-src="images/fulls/07.jpg"
+                data-lightbox-title="Ganesha Sculpture" data-lightbox-cat="Sculpts" aria-label="View Ganesha Sculpture">
+                <img src="images/thumbs/07.jpg" alt="Ganesha 3D Sculpture" loading="eager" draggable="false" />
+              </button>
+            </div>
+
+            <div class="showcase-col showcase-col--tall showcase-col--offset">
+              <button type="button" class="showcase-card showcase-card--tall" data-lightbox-src="images/fulls/13.jpg"
+                data-lightbox-title="Stylized Raptor" data-lightbox-cat="Characters" aria-label="View Stylized Raptor">
+                <img src="images/thumbs/13.jpg" alt="Stylized Raptor 3D Character" loading="eager" draggable="false" />
+              </button>
+            </div>
+
+            <div class="showcase-col showcase-col--tall">
+              <button type="button" class="showcase-card showcase-card--tall" data-lightbox-src="images/fulls/11.jpg"
+                data-lightbox-title="Stylized Adventurer" data-lightbox-cat="Characters"
+                aria-label="View Stylized Adventurer">
+                <img src="images/thumbs/11.jpg" alt="Stylized Purple Adventurer 3D Character" loading="eager"
+                  draggable="false" />
+              </button>
+            </div>
+
+            <div class="showcase-col showcase-col--stack">
+              <button type="button" class="showcase-card showcase-card--square" data-lightbox-src="images/fulls/17.jpg"
+                data-lightbox-title="Orc Warrior Bust" data-lightbox-cat="Characters"
+                aria-label="View Orc Warrior Bust">
+                <img src="images/thumbs/17.jpg" alt="Orc Warrior 3D Bust" loading="eager" draggable="false" />
+              </button>
+
+              <button type="button" class="showcase-card showcase-card--square" data-lightbox-src="images/fulls/06.jpg"
+                data-lightbox-title="Realistic Eyeball Study" data-lightbox-cat="Props & Studies"
+                aria-label="View Realistic Eyeball Study">
+                <img src="images/thumbs/06.jpg" alt="Realistic 3D Eyeball Study" loading="eager" draggable="false" />
+              </button>
+            </div>
+
+            <div class="showcase-col showcase-col--tall showcase-col--offset">
+              <button type="button" class="showcase-card showcase-card--tall" data-lightbox-src="images/fulls/02.jpg"
+                data-lightbox-title="Bhairab Stylized Mask" data-lightbox-cat="Sculpts"
+                aria-label="View Bhairab Stylized Mask">
+                <img src="images/thumbs/02.jpg" alt="Bhairab Stylized Mask 3D Sculpt" loading="eager"
+                  draggable="false" />
+              </button>
+            </div>
+
+            <div class="showcase-col showcase-col--tall">
+              <button type="button" class="showcase-card showcase-card--tall" data-lightbox-src="images/fulls/01.jpg"
+                data-lightbox-title="Hellboy Portrait Render" data-lightbox-cat="Characters"
+                aria-label="View Hellboy Portrait Render">
+                <img src="images/thumbs/01.jpg" alt="Hellboy Portrait 3D Render" loading="lazy" draggable="false" />
+              </button>
+            </div>
+
+            <div class="showcase-col showcase-col--stack">
+              <button type="button" class="showcase-card showcase-card--square" data-lightbox-src="images/fulls/08.jpg"
+                data-lightbox-title="Battle Axe — Realistic" data-lightbox-cat="Props & Studies"
+                aria-label="View Battle Axe Realistic">
+                <img src="images/thumbs/08.jpg" alt="Realistic Battle Axe 3D Prop" loading="lazy" draggable="false" />
+              </button>
+
+              <button type="button" class="showcase-card showcase-card--square" data-lightbox-src="images/fulls/09.jpg"
+                data-lightbox-title="Stylized Runic Axe" data-lightbox-cat="Props & Studies"
+                aria-label="View Stylized Runic Axe">
+                <img src="images/thumbs/09.jpg" alt="Stylized Runic Axe 3D Prop" loading="lazy" draggable="false" />
+              </button>
+            </div>
+
+            <div class="showcase-col showcase-col--tall showcase-col--offset">
+              <button type="button" class="showcase-card showcase-card--tall" data-lightbox-src="images/fulls/05.jpg"
+                data-lightbox-title="Dalai Lama Portrait Bust" data-lightbox-cat="Sculpts"
+                aria-label="View Dalai Lama Portrait Bust">
+                <img src="images/thumbs/05.jpg" alt="Dalai Lama Portrait Bust 3D Sculpt" loading="lazy"
+                  draggable="false" />
+              </button>
+            </div>
+
+            <div class="showcase-col showcase-col--tall">
+              <button type="button" class="showcase-card showcase-card--tall" data-lightbox-src="images/fulls/10.jpg"
+                data-lightbox-title="Warrior Character Concept" data-lightbox-cat="Characters"
+                aria-label="View Warrior Character Concept">
+                <img src="images/thumbs/10.jpg" alt="Warrior Character 3D Concept" loading="lazy" draggable="false" />
+              </button>
+            </div>
+
+            <div class="showcase-col showcase-col--stack">
+              <button type="button" class="showcase-card showcase-card--square" data-lightbox-src="images/fulls/12.jpg"
+                data-lightbox-title="Stylized Shark" data-lightbox-cat="Characters" aria-label="View Stylized Shark">
+                <img src="images/thumbs/12.jpg" alt="Stylized Shark 3D Character" loading="lazy" draggable="false" />
+              </button>
+
+              <button type="button" class="showcase-card showcase-card--square" data-lightbox-src="images/fulls/14.jpg"
+                data-lightbox-title="Traditional Makara Ornament" data-lightbox-cat="Props & Studies"
+                aria-label="View Traditional Makara Ornament">
+                <img src="images/thumbs/14.jpg" alt="Traditional Makara 3D Ornament" loading="lazy" draggable="false" />
+              </button>
+            </div>
+
+            <div class="showcase-col showcase-col--tall showcase-col--offset">
+              <button type="button" class="showcase-card showcase-card--tall" data-lightbox-src="images/fulls/16.jpg"
+                data-lightbox-title="Shikhara Temple Architecture" data-lightbox-cat="Props & Studies"
+                aria-label="View Shikhara Temple Architecture">
+                <img src="images/thumbs/16.jpg" alt="Shikhara Temple 3D Architecture" loading="lazy"
+                  draggable="false" />
+              </button>
+            </div>
+
+            <div class="showcase-col showcase-col--tall">
+              <button type="button" class="showcase-card showcase-card--tall" data-lightbox-src="images/fulls/03.jpg"
+                data-lightbox-title="Hellboy Clay Sculpt" data-lightbox-cat="Sculpts"
+                aria-label="View Hellboy Clay Sculpt">
+                <img src="images/thumbs/03.jpg" alt="Hellboy Clay 3D Sculpt" loading="lazy" draggable="false" />
+              </button>
+            </div>
+
+            <div class="showcase-col showcase-col--stack">
+              <button type="button" class="showcase-card showcase-card--square" data-lightbox-src="images/fulls/04.jpg"
+                data-lightbox-title="Dalai Lama Full Sculpt" data-lightbox-cat="Sculpts"
+                aria-label="View Dalai Lama Full Sculpt">
+                <img src="images/thumbs/04.jpg" alt="Dalai Lama Full 3D Sculpt" loading="lazy" draggable="false" />
+              </button>
+
+              <button type="button" class="showcase-card showcase-card--square" data-lightbox-src="images/fulls/15.jpg"
+                data-lightbox-title="Ornamental Woodcarving Relief" data-lightbox-cat="Props & Studies"
+                aria-label="View Ornamental Woodcarving Relief">
+                <img src="images/thumbs/15.jpg" alt="Ornamental Woodcarving 3D Relief" loading="lazy"
+                  draggable="false" />
+              </button>
+            </div>
+          </div>
+
+          <button type="button" class="showcase-arrow showcase-arrow--next" id="showcaseNext"
+            aria-label="Scroll artworks right">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+        </div>
       </div>
-    </header>
 
-    <main>
-      <!-- Hero Section -->
-      <section id="intro" class="hero">
-        <div class="hero-stage">
-          <div class="hero-copy">
-            <h1 class="hero-title">Art of Yajyu</h1>
-            <p class="hero-role">3D Character Artist</p>
-            <p class="hero-tagline">Projects. Ideas. Work in Progress.</p>
+      <!-- What I Work With Strip -->
+      <div class="tools-strip" aria-label="Software and tools">
+        <div class="container">
+          <h2 class="tools-heading">What I Work With</h2>
+          <ul class="tools-list">
+            <li class="tool-item">
+              <svg class="tool-icon" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M18.6 14.3a4.1 4.1 0 1 0 4.1 4.1 4.1 4.1 0 0 0-4.1-4.1zm0 6.2a2.1 2.1 0 1 1 2.1-2.1 2.1 2.1 0 0 1-2.1 2.1z" />
+                <path
+                  d="M27.3 15.1c-.9-2.2-2.6-4.1-4.8-5.3L14.8 4.4a1.4 1.4 0 0 0-1.9.3 1.4 1.4 0 0 0 .3 1.9l3.7 2.6H7.2a1.4 1.4 0 0 0 0 2.8h5.7l-7.2 5.2a1.4 1.4 0 0 0 1.6 2.3l4.1-3a7.9 7.9 0 0 0 7.2 9.4 7.9 7.9 0 0 0 8.7-10.8zm-8.7 8.1a4.9 4.9 0 1 1 4.9-4.9 4.9 4.9 0 0 1-4.9 4.9z" />
+              </svg>
+              <span>Blender</span>
+            </li>
 
-            <div class="hero-actions">
-              <a href="#work" class="btn-primary">
-                <span>View Work</span>
-                <svg
-                  width="18"
-                  height="18"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  aria-hidden="true"
-                >
+            <li class="tool-item">
+              <svg class="tool-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linejoin="round" aria-hidden="true">
+                <polygon points="6,5 27,11 11,27" />
+                <polyline points="16.5,8 19,19 8.5,16 16.5,8" />
+                <line x1="11.2" y1="6.5" x2="13.8" y2="17.5" />
+                <line x1="19" y1="19" x2="13.8" y2="17.5" />
+              </svg>
+              <span>Three.js</span>
+            </li>
+
+            <li class="tool-item">
+              <svg class="tool-icon" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+                <circle cx="17.5" cy="7.5" r="2.6" />
+                <path
+                  d="M9.5 11.8c3.6-1.4 8.2-1.8 13.4-.9a1.1 1.1 0 0 1 .4 2l-8.1 5.6 8.3-.7a1.1 1.1 0 0 1 .3 2.2l-13.2 1.6a1.1 1.1 0 0 1-.8-2l8.5-5.9-7.9.5a1.1 1.1 0 0 1-.9-2.4z" />
+                <path
+                  d="M12.5 23.2c2.5.4 6.2.8 9.2 3.3a1 1 0 0 1-1.3 1.5c-2.5-1.9-5.5-2.3-8.1-2.6a1.1 1.1 0 0 1 .2-2.2z" />
+              </svg>
+              <span>ZBrush</span>
+            </li>
+
+            <li class="tool-item">
+              <svg class="tool-icon" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+                <path d="M5 7h5.2l5.8 10.6L21.8 7H27v18h-4.5V14.2L17.4 23h-2.8l-5.1-8.8V25H5V7z" />
+              </svg>
+              <span>Maya</span>
+            </li>
+
+            <li class="tool-item">
+              <svg class="tool-icon" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M16 4 6 9.8v12.4L16 28l10-5.8V9.8L16 4zm6.4 15.8L16 23.5l-6.4-3.7v-2.6l6.4 3.7 3.8-2.2-10.2-5.9v-2.6L16 6.5l6.4 3.7v2.6L16 9.1l-3.8 2.2 10.2 5.9v2.6z" />
+              </svg>
+              <span>Substance</span>
+            </li>
+
+            <li class="tool-item">
+              <svg class="tool-icon" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M16 3.5 5.5 9.5v13L16 28.5l10.5-6v-13L16 3.5zm5.8 18.2h-3.1v-6.6l-2.7 3.7-2.7-3.7v6.6h-3.1V10.3h3l2.8 4 2.8-4h3v11.4z" />
+              </svg>
+              <span>Marvelous</span>
+            </li>
+
+            <li class="tool-item">
+              <svg class="tool-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"
+                aria-hidden="true">
+                <path
+                  d="M16 5.5c-5.8 0-10.5 4.3-10.5 9.6 0 3.7 2.2 6.8 5.4 8.4l1.1 2.5h8l1.1-2.5c3.2-1.6 5.4-4.7 5.4-8.4 0-5.3-4.7-9.6-10.5-9.6z" />
+                <circle cx="13.2" cy="17.2" r="1.7" fill="currentColor" stroke="none" />
+                <circle cx="18.8" cy="17.2" r="1.7" fill="currentColor" stroke="none" />
+              </svg>
+              <span>Marmoset</span>
+            </li>
+
+            <li class="tool-item">
+              <svg class="tool-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7"
+                aria-hidden="true">
+                <circle cx="16" cy="16" r="11" />
+                <path
+                  d="M12.2 11.4v7.4c0 1.4.8 2.2 2 2.2 1 0 1.8-.5 2.4-1.3V12c0-.5.2-.9.7-1.1v8.7c0 .6.4.9.9.9.4 0 .8-.2 1.1-.5"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Unreal Engine</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="work" class="section section--alabaster">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Selected Works</p>
+            <h2 class="section-title">Portfolio</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter portfolio">
+            <button type="button" class="filter-btn is-active" data-filter="all">
+              All
+            </button>
+            <button type="button" class="filter-btn" data-filter="Characters">
+              Characters
+            </button>
+            <button type="button" class="filter-btn" data-filter="Sculpts">
+              Sculpts
+            </button>
+            <button type="button" class="filter-btn" data-filter="Props & Studies">
+              Props &amp; Studies
+            </button>
+          </div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <article class="work-card" data-category="Sculpts">
+            <button type="button" class="work-card-btn" data-lightbox-src="images/fulls/07.jpg"
+              data-lightbox-title="Ganesha Sculpture" data-lightbox-cat="Sculpts">
+              <img src="images/thumbs/07.jpg" alt="Ganesha Sculpture" loading="lazy" />
+              <div class="work-card-overlay">
+                <span class="work-card-cat">Sculpts</span>
+                <h3 class="work-card-title">Ganesha Sculpture</h3>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="Sculpts">
+            <button type="button" class="work-card-btn" data-lightbox-src="images/fulls/02.jpg"
+              data-lightbox-title="Bhairab Stylized Mask" data-lightbox-cat="Sculpts">
+              <img src="images/thumbs/02.jpg" alt="Bhairab Stylized Mask" loading="lazy" />
+              <div class="work-card-overlay">
+                <span class="work-card-cat">Sculpts</span>
+                <h3 class="work-card-title">Bhairab Stylized Mask</h3>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="Characters">
+            <button type="button" class="work-card-btn" data-lightbox-src="images/fulls/17.jpg"
+              data-lightbox-title="Orc Warrior Bust" data-lightbox-cat="Characters">
+              <img src="images/thumbs/17.jpg" alt="Orc Warrior Bust" loading="lazy" />
+              <div class="work-card-overlay">
+                <span class="work-card-cat">Characters</span>
+                <h3 class="work-card-title">Orc Warrior Bust</h3>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="Characters">
+            <button type="button" class="work-card-btn" data-lightbox-src="images/fulls/11.jpg"
+              data-lightbox-title="Stylized Adventurer" data-lightbox-cat="Characters">
+              <img src="images/thumbs/11.jpg" alt="Stylized Adventurer" loading="lazy" />
+              <div class="work-card-overlay">
+                <span class="work-card-cat">Characters</span>
+                <h3 class="work-card-title">Stylized Adventurer</h3>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="Characters">
+            <button type="button" class="work-card-btn" data-lightbox-src="images/fulls/13.jpg"
+              data-lightbox-title="Stylized Raptor" data-lightbox-cat="Characters">
+              <img src="images/thumbs/13.jpg" alt="Stylized Raptor" loading="lazy" />
+              <div class="work-card-overlay">
+                <span class="work-card-cat">Characters</span>
+                <h3 class="work-card-title">Stylized Raptor</h3>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="Props & Studies">
+            <button type="button" class="work-card-btn" data-lightbox-src="images/fulls/06.jpg"
+              data-lightbox-title="Realistic Eyeball Study" data-lightbox-cat="Props & Studies">
+              <img src="images/thumbs/06.jpg" alt="Realistic Eyeball Study" loading="lazy" />
+              <div class="work-card-overlay">
+                <span class="work-card-cat">Props &amp; Studies</span>
+                <h3 class="work-card-title">Realistic Eyeball Study</h3>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="Characters">
+            <button type="button" class="work-card-btn" data-lightbox-src="images/fulls/01.jpg"
+              data-lightbox-title="Hellboy Portrait Render" data-lightbox-cat="Characters">
+              <img src="images/thumbs/01.jpg" alt="Hellboy Portrait Render" loading="lazy" />
+              <div class="work-card-overlay">
+                <span class="work-card-cat">Characters</span>
+                <h3 class="work-card-title">Hellboy Portrait Render</h3>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="Sculpts">
+            <button type="button" class="work-card-btn" data-lightbox-src="images/fulls/03.jpg"
+              data-lightbox-title="Hellboy Clay Sculpt" data-lightbox-cat="Sculpts">
+              <img src="images/thumbs/03.jpg" alt="Hellboy Clay Sculpt" loading="lazy" />
+              <div class="work-card-overlay">
+                <span class="work-card-cat">Sculpts</span>
+                <h3 class="work-card-title">Hellboy Clay Sculpt</h3>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="Sculpts">
+            <button type="button" class="work-card-btn" data-lightbox-src="images/fulls/05.jpg"
+              data-lightbox-title="Dalai Lama Portrait Bust" data-lightbox-cat="Sculpts">
+              <img src="images/thumbs/05.jpg" alt="Dalai Lama Portrait Bust" loading="lazy" />
+              <div class="work-card-overlay">
+                <span class="work-card-cat">Sculpts</span>
+                <h3 class="work-card-title">Dalai Lama Portrait Bust</h3>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="Sculpts">
+            <button type="button" class="work-card-btn" data-lightbox-src="images/fulls/04.jpg"
+              data-lightbox-title="Dalai Lama Full Sculpt" data-lightbox-cat="Sculpts">
+              <img src="images/thumbs/04.jpg" alt="Dalai Lama Full Sculpt" loading="lazy" />
+              <div class="work-card-overlay">
+                <span class="work-card-cat">Sculpts</span>
+                <h3 class="work-card-title">Dalai Lama Full Sculpt</h3>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="Characters">
+            <button type="button" class="work-card-btn" data-lightbox-src="images/fulls/10.jpg"
+              data-lightbox-title="Warrior Character Concept" data-lightbox-cat="Characters">
+              <img src="images/thumbs/10.jpg" alt="Warrior Character Concept" loading="lazy" />
+              <div class="work-card-overlay">
+                <span class="work-card-cat">Characters</span>
+                <h3 class="work-card-title">Warrior Character Concept</h3>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="Characters">
+            <button type="button" class="work-card-btn" data-lightbox-src="images/fulls/12.jpg"
+              data-lightbox-title="Stylized Shark" data-lightbox-cat="Characters">
+              <img src="images/thumbs/12.jpg" alt="Stylized Shark" loading="lazy" />
+              <div class="work-card-overlay">
+                <span class="work-card-cat">Characters</span>
+                <h3 class="work-card-title">Stylized Shark</h3>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="Props & Studies">
+            <button type="button" class="work-card-btn" data-lightbox-src="images/fulls/08.jpg"
+              data-lightbox-title="Battle Axe — Realistic" data-lightbox-cat="Props & Studies">
+              <img src="images/thumbs/08.jpg" alt="Battle Axe Realistic" loading="lazy" />
+              <div class="work-card-overlay">
+                <span class="work-card-cat">Props &amp; Studies</span>
+                <h3 class="work-card-title">Battle Axe — Realistic</h3>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="Props & Studies">
+            <button type="button" class="work-card-btn" data-lightbox-src="images/fulls/09.jpg"
+              data-lightbox-title="Stylized Runic Axe" data-lightbox-cat="Props & Studies">
+              <img src="images/thumbs/09.jpg" alt="Stylized Runic Axe" loading="lazy" />
+              <div class="work-card-overlay">
+                <span class="work-card-cat">Props &amp; Studies</span>
+                <h3 class="work-card-title">Stylized Runic Axe</h3>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="Props & Studies">
+            <button type="button" class="work-card-btn" data-lightbox-src="images/fulls/14.jpg"
+              data-lightbox-title="Traditional Makara Ornament" data-lightbox-cat="Props & Studies">
+              <img src="images/thumbs/14.jpg" alt="Traditional Makara Ornament" loading="lazy" />
+              <div class="work-card-overlay">
+                <span class="work-card-cat">Props &amp; Studies</span>
+                <h3 class="work-card-title">Traditional Makara Ornament</h3>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="Props & Studies">
+            <button type="button" class="work-card-btn" data-lightbox-src="images/fulls/15.jpg"
+              data-lightbox-title="Ornamental Woodcarving Relief" data-lightbox-cat="Props & Studies">
+              <img src="images/thumbs/15.jpg" alt="Ornamental Woodcarving Relief" loading="lazy" />
+              <div class="work-card-overlay">
+                <span class="work-card-cat">Props &amp; Studies</span>
+                <h3 class="work-card-title">Ornamental Woodcarving Relief</h3>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="Props & Studies">
+            <button type="button" class="work-card-btn" data-lightbox-src="images/fulls/16.jpg"
+              data-lightbox-title="Shikhara Temple Architecture" data-lightbox-cat="Props & Studies">
+              <img src="images/thumbs/16.jpg" alt="Shikhara Temple Architecture" loading="lazy" />
+              <div class="work-card-overlay">
+                <span class="work-card-cat">Props &amp; Studies</span>
+                <h3 class="work-card-title">Shikhara Temple Architecture</h3>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- What I Do Section -->
+    <section id="one" class="section section--linen">
+      <div class="container">
+        <div class="split-layout">
+          <div class="split-intro">
+            <p class="eyebrow">01 / Craft</p>
+            <h2 class="section-title">What I Do as an Artist</h2>
+            <p class="section-lead">
+              I create high-quality 3D models, assets, and visuals for
+              ecommerce products, interactive digital experiences to
+              print-ready assets.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <div class="service-card">
+              <span class="service-num">01</span>
+              <h3>Character &amp; Creature Art</h3>
+              <p>
+                Stylized and realistic character sculpts with strong silhouette,
+                anatomy, and expressive form built for games and cinematics.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <span class="service-num">02</span>
+              <h3>Product &amp; Interactive 3D</h3>
+              <p>
+                Clean topology, PBR look-dev, and lightweight real-time assets
+                tailored for e-commerce, WebGL, and interactive showcases.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <span class="service-num">03</span>
+              <h3>Collectibles &amp; 3D Print</h3>
+              <p>
+                Intricate cultural sculptures, reliefs, and watertight
+                production-ready meshes engineered for high-resolution 3D
+                printing.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who I Am Section -->
+    <section id="two" class="section section--alabaster">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-visual">
+            <div class="about-card about-card--main">
+              <img src="images/thumbs/07.jpg" alt="Ganesha Sculpture by Yajyu Manandhar" loading="lazy" />
+            </div>
+            <div class="about-card about-card--accent">
+              <img src="images/thumbs/02.jpg" alt="Bhairab Mask by Yajyu Manandhar" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <p class="eyebrow">02 / About</p>
+            <h2 class="section-title">Who I Am</h2>
+            <p class="section-lead">
+              I’m Yajyu Manandhar, a 3D artist and designer working across
+              digital modeling, product visuals, and creative technology. I
+              focus on clean execution, strong form, and production-ready
+              results.
+            </p>
+
+            <div class="about-cta">
+              <a href="#contact" class="btn-primary">
+                <span>Say Hello</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M5 12h14" />
                   <path d="m13 6 6 6-6 6" />
                 </svg>
               </a>
             </div>
-
-            <a href="#work" class="explore-link">
-              <svg
-                width="16"
-                height="16"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.75"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <path d="M12 5v14" />
-                <path d="m18 13-6 6-6-6" />
-              </svg>
-              <span>Explore</span>
-            </a>
-          </div>
-
-          <!-- Staggered Editorial Showcase Cards -->
-          <div class="hero-showcase" aria-label="Featured 3D artworks">
-            <div class="showcase-col showcase-col--tall">
-              <button
-                type="button"
-                class="showcase-card showcase-card--tall"
-                data-lightbox-src="images/fulls/07.jpg"
-                data-lightbox-title="Ganesha Sculpture"
-                data-lightbox-cat="Sculpts"
-                aria-label="View Ganesha Sculpture"
-              >
-                <img
-                  src="images/thumbs/07.jpg"
-                  alt="Ganesha 3D Sculpture"
-                  loading="eager"
-                />
-              </button>
-            </div>
-
-            <div class="showcase-col showcase-col--tall showcase-col--offset">
-              <button
-                type="button"
-                class="showcase-card showcase-card--tall"
-                data-lightbox-src="images/fulls/13.jpg"
-                data-lightbox-title="Stylized Raptor"
-                data-lightbox-cat="Characters"
-                aria-label="View Stylized Raptor"
-              >
-                <img
-                  src="images/thumbs/13.jpg"
-                  alt="Stylized Raptor 3D Character"
-                  loading="eager"
-                />
-              </button>
-            </div>
-
-            <div class="showcase-col showcase-col--tall">
-              <button
-                type="button"
-                class="showcase-card showcase-card--tall"
-                data-lightbox-src="images/fulls/11.jpg"
-                data-lightbox-title="Stylized Adventurer"
-                data-lightbox-cat="Characters"
-                aria-label="View Stylized Adventurer"
-              >
-                <img
-                  src="images/thumbs/11.jpg"
-                  alt="Stylized Purple Adventurer 3D Character"
-                  loading="eager"
-                />
-              </button>
-            </div>
-
-            <div class="showcase-col showcase-col--stack">
-              <button
-                type="button"
-                class="showcase-card showcase-card--square"
-                data-lightbox-src="images/fulls/17.jpg"
-                data-lightbox-title="Orc Warrior Bust"
-                data-lightbox-cat="Characters"
-                aria-label="View Orc Warrior Bust"
-              >
-                <img
-                  src="images/thumbs/17.jpg"
-                  alt="Orc Warrior 3D Bust"
-                  loading="eager"
-                />
-              </button>
-
-              <button
-                type="button"
-                class="showcase-card showcase-card--square"
-                data-lightbox-src="images/fulls/06.jpg"
-                data-lightbox-title="Realistic Eyeball Study"
-                data-lightbox-cat="Props & Studies"
-                aria-label="View Realistic Eyeball Study"
-              >
-                <img
-                  src="images/thumbs/06.jpg"
-                  alt="Realistic 3D Eyeball Study"
-                  loading="eager"
-                />
-              </button>
-            </div>
-
-            <div class="showcase-col showcase-col--tall showcase-col--peek">
-              <button
-                type="button"
-                class="showcase-card showcase-card--tall"
-                data-lightbox-src="images/fulls/02.jpg"
-                data-lightbox-title="Bhairab Stylized Mask"
-                data-lightbox-cat="Sculpts"
-                aria-label="View Bhairab Stylized Mask"
-              >
-                <img
-                  src="images/thumbs/02.jpg"
-                  alt="Bhairab Stylized Mask 3D Sculpt"
-                  loading="eager"
-                />
-              </button>
-            </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <!-- What I Work With Strip -->
-        <div class="tools-strip" aria-label="Software and tools">
-          <div class="container">
-            <h2 class="tools-heading">What I Work With</h2>
-            <ul class="tools-list">
-              <li class="tool-item">
-                <svg class="tool-icon" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
-                  <path d="M18.6 14.3a4.1 4.1 0 1 0 4.1 4.1 4.1 4.1 0 0 0-4.1-4.1zm0 6.2a2.1 2.1 0 1 1 2.1-2.1 2.1 2.1 0 0 1-2.1 2.1z" />
-                  <path d="M27.3 15.1c-.9-2.2-2.6-4.1-4.8-5.3L14.8 4.4a1.4 1.4 0 0 0-1.9.3 1.4 1.4 0 0 0 .3 1.9l3.7 2.6H7.2a1.4 1.4 0 0 0 0 2.8h5.7l-7.2 5.2a1.4 1.4 0 0 0 1.6 2.3l4.1-3a7.9 7.9 0 0 0 7.2 9.4 7.9 7.9 0 0 0 8.7-10.8zm-8.7 8.1a4.9 4.9 0 1 1 4.9-4.9 4.9 4.9 0 0 1-4.9 4.9z" />
-                </svg>
-                <span>Blender</span>
-              </li>
+    <!-- Contact Section -->
+    <section id="contact" class="section section--linen contact-section">
+      <div class="container container--narrow">
+        <p class="eyebrow">03 / Connect</p>
+        <h2 class="section-title">Say Hello.</h2>
+        <p class="section-lead">
+          Follow me on the Social Networks! Find my WIPs, sketches, and the
+          latest news.
+        </p>
 
-              <li class="tool-item">
-                <svg class="tool-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
-                  <polygon points="6,5 27,11 11,27" />
-                  <polyline points="16.5,8 19,19 8.5,16 16.5,8" />
-                  <line x1="11.2" y1="6.5" x2="13.8" y2="17.5" />
-                  <line x1="19" y1="19" x2="13.8" y2="17.5" />
-                </svg>
-                <span>Three.js</span>
-              </li>
-
-              <li class="tool-item">
-                <svg class="tool-icon" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
-                  <circle cx="17.5" cy="7.5" r="2.6" />
-                  <path d="M9.5 11.8c3.6-1.4 8.2-1.8 13.4-.9a1.1 1.1 0 0 1 .4 2l-8.1 5.6 8.3-.7a1.1 1.1 0 0 1 .3 2.2l-13.2 1.6a1.1 1.1 0 0 1-.8-2l8.5-5.9-7.9.5a1.1 1.1 0 0 1-.9-2.4z" />
-                  <path d="M12.5 23.2c2.5.4 6.2.8 9.2 3.3a1 1 0 0 1-1.3 1.5c-2.5-1.9-5.5-2.3-8.1-2.6a1.1 1.1 0 0 1 .2-2.2z" />
-                </svg>
-                <span>ZBrush</span>
-              </li>
-
-              <li class="tool-item">
-                <svg class="tool-icon" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
-                  <path d="M5 7h5.2l5.8 10.6L21.8 7H27v18h-4.5V14.2L17.4 23h-2.8l-5.1-8.8V25H5V7z" />
-                </svg>
-                <span>Maya</span>
-              </li>
-
-              <li class="tool-item">
-                <svg class="tool-icon" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
-                  <path d="M16 4 6 9.8v12.4L16 28l10-5.8V9.8L16 4zm6.4 15.8L16 23.5l-6.4-3.7v-2.6l6.4 3.7 3.8-2.2-10.2-5.9v-2.6L16 6.5l6.4 3.7v2.6L16 9.1l-3.8 2.2 10.2 5.9v2.6z" />
-                </svg>
-                <span>Substance</span>
-              </li>
-
-              <li class="tool-item">
-                <svg class="tool-icon" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
-                  <path d="M16 3.5 5.5 9.5v13L16 28.5l10.5-6v-13L16 3.5zm5.8 18.2h-3.1v-6.6l-2.7 3.7-2.7-3.7v6.6h-3.1V10.3h3l2.8 4 2.8-4h3v11.4z" />
-                </svg>
-                <span>Marvelous</span>
-              </li>
-
-              <li class="tool-item">
-                <svg class="tool-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                  <path d="M16 5.5c-5.8 0-10.5 4.3-10.5 9.6 0 3.7 2.2 6.8 5.4 8.4l1.1 2.5h8l1.1-2.5c3.2-1.6 5.4-4.7 5.4-8.4 0-5.3-4.7-9.6-10.5-9.6z" />
-                  <circle cx="13.2" cy="17.2" r="1.7" fill="currentColor" stroke="none" />
-                  <circle cx="18.8" cy="17.2" r="1.7" fill="currentColor" stroke="none" />
-                </svg>
-                <span>Marmoset</span>
-              </li>
-
-              <li class="tool-item">
-                <svg class="tool-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-                  <circle cx="16" cy="16" r="11" />
-                  <path
-                    d="M12.2 11.4v7.4c0 1.4.8 2.2 2 2.2 1 0 1.8-.5 2.4-1.3V12c0-.5.2-.9.7-1.1v8.7c0 .6.4.9.9.9.4 0 .8-.2 1.1-.5"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                </svg>
-                <span>Unreal Engine</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- Portfolio Section -->
-      <section id="work" class="section section--alabaster">
-        <div class="container">
-          <div class="section-header">
-            <div>
-              <p class="eyebrow">Selected Works</p>
-              <h2 class="section-title">Portfolio</h2>
-            </div>
-
-            <div class="filter-bar" role="tablist" aria-label="Filter portfolio">
-              <button type="button" class="filter-btn is-active" data-filter="all">
-                All
-              </button>
-              <button type="button" class="filter-btn" data-filter="Characters">
-                Characters
-              </button>
-              <button type="button" class="filter-btn" data-filter="Sculpts">
-                Sculpts
-              </button>
-              <button type="button" class="filter-btn" data-filter="Props & Studies">
-                Props &amp; Studies
-              </button>
-            </div>
-          </div>
-
-          <div class="portfolio-grid" id="portfolioGrid">
-            <article class="work-card" data-category="Sculpts">
-              <button
-                type="button"
-                class="work-card-btn"
-                data-lightbox-src="images/fulls/07.jpg"
-                data-lightbox-title="Ganesha Sculpture"
-                data-lightbox-cat="Sculpts"
-              >
-                <img src="images/thumbs/07.jpg" alt="Ganesha Sculpture" loading="lazy" />
-                <div class="work-card-overlay">
-                  <span class="work-card-cat">Sculpts</span>
-                  <h3 class="work-card-title">Ganesha Sculpture</h3>
-                </div>
-              </button>
-            </article>
-
-            <article class="work-card" data-category="Sculpts">
-              <button
-                type="button"
-                class="work-card-btn"
-                data-lightbox-src="images/fulls/02.jpg"
-                data-lightbox-title="Bhairab Stylized Mask"
-                data-lightbox-cat="Sculpts"
-              >
-                <img src="images/thumbs/02.jpg" alt="Bhairab Stylized Mask" loading="lazy" />
-                <div class="work-card-overlay">
-                  <span class="work-card-cat">Sculpts</span>
-                  <h3 class="work-card-title">Bhairab Stylized Mask</h3>
-                </div>
-              </button>
-            </article>
-
-            <article class="work-card" data-category="Characters">
-              <button
-                type="button"
-                class="work-card-btn"
-                data-lightbox-src="images/fulls/17.jpg"
-                data-lightbox-title="Orc Warrior Bust"
-                data-lightbox-cat="Characters"
-              >
-                <img src="images/thumbs/17.jpg" alt="Orc Warrior Bust" loading="lazy" />
-                <div class="work-card-overlay">
-                  <span class="work-card-cat">Characters</span>
-                  <h3 class="work-card-title">Orc Warrior Bust</h3>
-                </div>
-              </button>
-            </article>
-
-            <article class="work-card" data-category="Characters">
-              <button
-                type="button"
-                class="work-card-btn"
-                data-lightbox-src="images/fulls/11.jpg"
-                data-lightbox-title="Stylized Adventurer"
-                data-lightbox-cat="Characters"
-              >
-                <img src="images/thumbs/11.jpg" alt="Stylized Adventurer" loading="lazy" />
-                <div class="work-card-overlay">
-                  <span class="work-card-cat">Characters</span>
-                  <h3 class="work-card-title">Stylized Adventurer</h3>
-                </div>
-              </button>
-            </article>
-
-            <article class="work-card" data-category="Characters">
-              <button
-                type="button"
-                class="work-card-btn"
-                data-lightbox-src="images/fulls/13.jpg"
-                data-lightbox-title="Stylized Raptor"
-                data-lightbox-cat="Characters"
-              >
-                <img src="images/thumbs/13.jpg" alt="Stylized Raptor" loading="lazy" />
-                <div class="work-card-overlay">
-                  <span class="work-card-cat">Characters</span>
-                  <h3 class="work-card-title">Stylized Raptor</h3>
-                </div>
-              </button>
-            </article>
-
-            <article class="work-card" data-category="Props & Studies">
-              <button
-                type="button"
-                class="work-card-btn"
-                data-lightbox-src="images/fulls/06.jpg"
-                data-lightbox-title="Realistic Eyeball Study"
-                data-lightbox-cat="Props & Studies"
-              >
-                <img src="images/thumbs/06.jpg" alt="Realistic Eyeball Study" loading="lazy" />
-                <div class="work-card-overlay">
-                  <span class="work-card-cat">Props &amp; Studies</span>
-                  <h3 class="work-card-title">Realistic Eyeball Study</h3>
-                </div>
-              </button>
-            </article>
-
-            <article class="work-card" data-category="Characters">
-              <button
-                type="button"
-                class="work-card-btn"
-                data-lightbox-src="images/fulls/01.jpg"
-                data-lightbox-title="Hellboy Portrait Render"
-                data-lightbox-cat="Characters"
-              >
-                <img src="images/thumbs/01.jpg" alt="Hellboy Portrait Render" loading="lazy" />
-                <div class="work-card-overlay">
-                  <span class="work-card-cat">Characters</span>
-                  <h3 class="work-card-title">Hellboy Portrait Render</h3>
-                </div>
-              </button>
-            </article>
-
-            <article class="work-card" data-category="Sculpts">
-              <button
-                type="button"
-                class="work-card-btn"
-                data-lightbox-src="images/fulls/03.jpg"
-                data-lightbox-title="Hellboy Clay Sculpt"
-                data-lightbox-cat="Sculpts"
-              >
-                <img src="images/thumbs/03.jpg" alt="Hellboy Clay Sculpt" loading="lazy" />
-                <div class="work-card-overlay">
-                  <span class="work-card-cat">Sculpts</span>
-                  <h3 class="work-card-title">Hellboy Clay Sculpt</h3>
-                </div>
-              </button>
-            </article>
-
-            <article class="work-card" data-category="Sculpts">
-              <button
-                type="button"
-                class="work-card-btn"
-                data-lightbox-src="images/fulls/05.jpg"
-                data-lightbox-title="Dalai Lama Portrait Bust"
-                data-lightbox-cat="Sculpts"
-              >
-                <img src="images/thumbs/05.jpg" alt="Dalai Lama Portrait Bust" loading="lazy" />
-                <div class="work-card-overlay">
-                  <span class="work-card-cat">Sculpts</span>
-                  <h3 class="work-card-title">Dalai Lama Portrait Bust</h3>
-                </div>
-              </button>
-            </article>
-
-            <article class="work-card" data-category="Sculpts">
-              <button
-                type="button"
-                class="work-card-btn"
-                data-lightbox-src="images/fulls/04.jpg"
-                data-lightbox-title="Dalai Lama Full Sculpt"
-                data-lightbox-cat="Sculpts"
-              >
-                <img src="images/thumbs/04.jpg" alt="Dalai Lama Full Sculpt" loading="lazy" />
-                <div class="work-card-overlay">
-                  <span class="work-card-cat">Sculpts</span>
-                  <h3 class="work-card-title">Dalai Lama Full Sculpt</h3>
-                </div>
-              </button>
-            </article>
-
-            <article class="work-card" data-category="Characters">
-              <button
-                type="button"
-                class="work-card-btn"
-                data-lightbox-src="images/fulls/10.jpg"
-                data-lightbox-title="Warrior Character Concept"
-                data-lightbox-cat="Characters"
-              >
-                <img src="images/thumbs/10.jpg" alt="Warrior Character Concept" loading="lazy" />
-                <div class="work-card-overlay">
-                  <span class="work-card-cat">Characters</span>
-                  <h3 class="work-card-title">Warrior Character Concept</h3>
-                </div>
-              </button>
-            </article>
-
-            <article class="work-card" data-category="Characters">
-              <button
-                type="button"
-                class="work-card-btn"
-                data-lightbox-src="images/fulls/12.jpg"
-                data-lightbox-title="Stylized Shark"
-                data-lightbox-cat="Characters"
-              >
-                <img src="images/thumbs/12.jpg" alt="Stylized Shark" loading="lazy" />
-                <div class="work-card-overlay">
-                  <span class="work-card-cat">Characters</span>
-                  <h3 class="work-card-title">Stylized Shark</h3>
-                </div>
-              </button>
-            </article>
-
-            <article class="work-card" data-category="Props & Studies">
-              <button
-                type="button"
-                class="work-card-btn"
-                data-lightbox-src="images/fulls/08.jpg"
-                data-lightbox-title="Battle Axe — Realistic"
-                data-lightbox-cat="Props & Studies"
-              >
-                <img src="images/thumbs/08.jpg" alt="Battle Axe Realistic" loading="lazy" />
-                <div class="work-card-overlay">
-                  <span class="work-card-cat">Props &amp; Studies</span>
-                  <h3 class="work-card-title">Battle Axe — Realistic</h3>
-                </div>
-              </button>
-            </article>
-
-            <article class="work-card" data-category="Props & Studies">
-              <button
-                type="button"
-                class="work-card-btn"
-                data-lightbox-src="images/fulls/09.jpg"
-                data-lightbox-title="Stylized Runic Axe"
-                data-lightbox-cat="Props & Studies"
-              >
-                <img src="images/thumbs/09.jpg" alt="Stylized Runic Axe" loading="lazy" />
-                <div class="work-card-overlay">
-                  <span class="work-card-cat">Props &amp; Studies</span>
-                  <h3 class="work-card-title">Stylized Runic Axe</h3>
-                </div>
-              </button>
-            </article>
-
-            <article class="work-card" data-category="Props & Studies">
-              <button
-                type="button"
-                class="work-card-btn"
-                data-lightbox-src="images/fulls/14.jpg"
-                data-lightbox-title="Traditional Makara Ornament"
-                data-lightbox-cat="Props & Studies"
-              >
-                <img src="images/thumbs/14.jpg" alt="Traditional Makara Ornament" loading="lazy" />
-                <div class="work-card-overlay">
-                  <span class="work-card-cat">Props &amp; Studies</span>
-                  <h3 class="work-card-title">Traditional Makara Ornament</h3>
-                </div>
-              </button>
-            </article>
-
-            <article class="work-card" data-category="Props & Studies">
-              <button
-                type="button"
-                class="work-card-btn"
-                data-lightbox-src="images/fulls/15.jpg"
-                data-lightbox-title="Ornamental Woodcarving Relief"
-                data-lightbox-cat="Props & Studies"
-              >
-                <img src="images/thumbs/15.jpg" alt="Ornamental Woodcarving Relief" loading="lazy" />
-                <div class="work-card-overlay">
-                  <span class="work-card-cat">Props &amp; Studies</span>
-                  <h3 class="work-card-title">Ornamental Woodcarving Relief</h3>
-                </div>
-              </button>
-            </article>
-
-            <article class="work-card" data-category="Props & Studies">
-              <button
-                type="button"
-                class="work-card-btn"
-                data-lightbox-src="images/fulls/16.jpg"
-                data-lightbox-title="Shikhara Temple Architecture"
-                data-lightbox-cat="Props & Studies"
-              >
-                <img src="images/thumbs/16.jpg" alt="Shikhara Temple Architecture" loading="lazy" />
-                <div class="work-card-overlay">
-                  <span class="work-card-cat">Props &amp; Studies</span>
-                  <h3 class="work-card-title">Shikhara Temple Architecture</h3>
-                </div>
-              </button>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- What I Do Section -->
-      <section id="one" class="section section--linen">
-        <div class="container">
-          <div class="split-layout">
-            <div class="split-intro">
-              <p class="eyebrow">01 / Craft</p>
-              <h2 class="section-title">What I Do as an Artist</h2>
-              <p class="section-lead">
-                I create high-quality 3D models, assets, and visuals for
-                ecommerce products, interactive digital experiences to
-                print-ready assets.
-              </p>
-            </div>
-
-            <div class="services-grid">
-              <div class="service-card">
-                <span class="service-num">01</span>
-                <h3>Character &amp; Creature Art</h3>
-                <p>
-                  Stylized and realistic character sculpts with strong silhouette,
-                  anatomy, and expressive form built for games and cinematics.
-                </p>
-              </div>
-
-              <div class="service-card">
-                <span class="service-num">02</span>
-                <h3>Product &amp; Interactive 3D</h3>
-                <p>
-                  Clean topology, PBR look-dev, and lightweight real-time assets
-                  tailored for e-commerce, WebGL, and interactive showcases.
-                </p>
-              </div>
-
-              <div class="service-card">
-                <span class="service-num">03</span>
-                <h3>Collectibles &amp; 3D Print</h3>
-                <p>
-                  Intricate cultural sculptures, reliefs, and watertight
-                  production-ready meshes engineered for high-resolution 3D
-                  printing.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Who I Am Section -->
-      <section id="two" class="section section--alabaster">
-        <div class="container">
-          <div class="about-layout">
-            <div class="about-visual">
-              <div class="about-card about-card--main">
-                <img
-                  src="images/thumbs/07.jpg"
-                  alt="Ganesha Sculpture by Yajyu Manandhar"
-                  loading="lazy"
-                />
-              </div>
-              <div class="about-card about-card--accent">
-                <img
-                  src="images/thumbs/02.jpg"
-                  alt="Bhairab Mask by Yajyu Manandhar"
-                  loading="lazy"
-                />
-              </div>
-            </div>
-
-            <div class="about-copy">
-              <p class="eyebrow">02 / About</p>
-              <h2 class="section-title">Who I Am</h2>
-              <p class="section-lead">
-                I’m Yajyu Manandhar, a 3D artist and designer working across
-                digital modeling, product visuals, and creative technology. I
-                focus on clean execution, strong form, and production-ready
-                results.
-              </p>
-
-              <div class="about-cta">
-                <a href="#contact" class="btn-primary">
-                  <span>Say Hello</span>
-                  <svg
-                    width="18"
-                    height="18"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 12h14" />
-                    <path d="m13 6 6 6-6 6" />
-                  </svg>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Contact Section -->
-      <section id="contact" class="section section--linen contact-section">
-        <div class="container container--narrow">
-          <p class="eyebrow">03 / Connect</p>
-          <h2 class="section-title">Say Hello.</h2>
-          <p class="section-lead">
-            Follow me on the Social Networks! Find my WIPs, sketches, and the
-            latest news.
-          </p>
-
-          <ul class="social-grid">
-            <li>
-              <a
-                href="https://www.artstation.com/yajyumanandhar2"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="social-pill"
-              >
-                <i class="fab fa-artstation" aria-hidden="true"></i>
-                <span>ArtStation</span>
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://www.instagram.com/yajyumanandhar/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="social-pill"
-              >
-                <i class="fab fa-instagram" aria-hidden="true"></i>
-                <span>Instagram</span>
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://www.linkedin.com/in/yajyu-manandhar-117573b5/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="social-pill"
-              >
-                <i class="fab fa-linkedin-in" aria-hidden="true"></i>
-                <span>LinkedIn</span>
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://www.youtube.com/@yajyumanandhar3104"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="social-pill"
-              >
-                <i class="fab fa-youtube" aria-hidden="true"></i>
-                <span>YouTube</span>
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://vimeo.com/user78202978"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="social-pill"
-              >
-                <i class="fab fa-vimeo-v" aria-hidden="true"></i>
-                <span>Vimeo</span>
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://www.facebook.com/yajyu.manandhar"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="social-pill"
-              >
-                <i class="fab fa-facebook-f" aria-hidden="true"></i>
-                <span>Facebook</span>
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <p class="copyright">&copy; Yajyu Manandhar. All Rights Reserved.</p>
-
-        <ul class="footer-icons">
+        <ul class="social-grid">
           <li>
-            <a
-              href="https://www.artstation.com/yajyumanandhar2"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="ArtStation"
-            >
-              <i class="fab fa-artstation"></i>
+            <a href="https://www.artstation.com/yajyumanandhar2" target="_blank" rel="noopener noreferrer"
+              class="social-pill">
+              <i class="fab fa-artstation" aria-hidden="true"></i>
+              <span>ArtStation</span>
             </a>
           </li>
           <li>
-            <a
-              href="https://www.instagram.com/yajyumanandhar/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Instagram"
-            >
-              <i class="fab fa-instagram"></i>
+            <a href="https://www.instagram.com/yajyumanandhar/" target="_blank" rel="noopener noreferrer"
+              class="social-pill">
+              <i class="fab fa-instagram" aria-hidden="true"></i>
+              <span>Instagram</span>
             </a>
           </li>
           <li>
-            <a
-              href="https://www.linkedin.com/in/yajyu-manandhar-117573b5/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-            >
-              <i class="fab fa-linkedin-in"></i>
+            <a href="https://www.linkedin.com/in/yajyu-manandhar-117573b5/" target="_blank" rel="noopener noreferrer"
+              class="social-pill">
+              <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+              <span>LinkedIn</span>
             </a>
           </li>
           <li>
-            <a
-              href="https://www.youtube.com/@yajyumanandhar3104"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="YouTube"
-            >
-              <i class="fab fa-youtube"></i>
+            <a href="https://www.youtube.com/@yajyumanandhar3104" target="_blank" rel="noopener noreferrer"
+              class="social-pill">
+              <i class="fab fa-youtube" aria-hidden="true"></i>
+              <span>YouTube</span>
             </a>
           </li>
           <li>
-            <a
-              href="https://vimeo.com/user78202978"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Vimeo"
-            >
-              <i class="fab fa-vimeo-v"></i>
+            <a href="https://vimeo.com/user78202978" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <i class="fab fa-vimeo-v" aria-hidden="true"></i>
+              <span>Vimeo</span>
             </a>
           </li>
           <li>
-            <a
-              href="https://www.facebook.com/yajyu.manandhar"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Facebook"
-            >
-              <i class="fab fa-facebook-f"></i>
+            <a href="https://www.facebook.com/yajyu.manandhar" target="_blank" rel="noopener noreferrer"
+              class="social-pill">
+              <i class="fab fa-facebook-f" aria-hidden="true"></i>
+              <span>Facebook</span>
             </a>
           </li>
         </ul>
       </div>
-    </footer>
+    </section>
+  </main>
 
-    <!-- Lightbox Modal -->
-    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
-      <div class="lightbox-backdrop" data-lightbox-close></div>
-      <div class="lightbox-content">
-        <button
-          type="button"
-          class="lightbox-close"
-          data-lightbox-close
-          aria-label="Close image preview"
-        >
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <path d="M18 6 6 18M6 6l12 12" />
-          </svg>
-        </button>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="copyright">&copy; Yajyu Manandhar. All Rights Reserved.</p>
 
-        <button
-          type="button"
-          class="lightbox-nav lightbox-prev"
-          id="lightboxPrev"
-          aria-label="Previous artwork"
-        >
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="m15 18-6-6 6-6" />
-          </svg>
-        </button>
-
-        <figure class="lightbox-figure">
-          <img src="" alt="" id="lightboxImg" />
-          <figcaption class="lightbox-caption">
-            <span class="lightbox-title" id="lightboxTitle"></span>
-            <span class="lightbox-meta" id="lightboxCounter"></span>
-          </figcaption>
-        </figure>
-
-        <button
-          type="button"
-          class="lightbox-nav lightbox-next"
-          id="lightboxNext"
-          aria-label="Next artwork"
-        >
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="m9 18 6-6-6-6" />
-          </svg>
-        </button>
-      </div>
+      <ul class="footer-icons">
+        <li>
+          <a href="https://www.artstation.com/yajyumanandhar2" target="_blank" rel="noopener noreferrer"
+            aria-label="ArtStation">
+            <i class="fab fa-artstation"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/yajyumanandhar/" target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/yajyu-manandhar-117573b5/" target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.youtube.com/@yajyumanandhar3104" target="_blank" rel="noopener noreferrer"
+            aria-label="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://vimeo.com/user78202978" target="_blank" rel="noopener noreferrer" aria-label="Vimeo">
+            <i class="fab fa-vimeo-v"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.facebook.com/yajyu.manandhar" target="_blank" rel="noopener noreferrer"
+            aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+        </li>
+      </ul>
     </div>
+  </footer>
 
-    <script src="assets/js/redesign.js"></script>
-  </body>
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close image preview">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round">
+          <path d="M18 6 6 18M6 6l12 12" />
+        </svg>
+      </button>
+
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous artwork">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="m15 18-6-6 6-6" />
+        </svg>
+      </button>
+
+      <figure class="lightbox-figure">
+        <img src="" alt="" id="lightboxImg" />
+        <figcaption class="lightbox-caption">
+          <span class="lightbox-title" id="lightboxTitle"></span>
+          <span class="lightbox-meta" id="lightboxCounter"></span>
+        </figcaption>
+      </figure>
+
+      <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next artwork">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="m9 18 6-6-6-6" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="assets/js/redesign.js"></script>
+</body>
+
 </html>
