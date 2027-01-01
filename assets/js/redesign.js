@@ -116,10 +116,8 @@
     document.body.style.overflow = '';
   }
 
-  // Hero showcase horizontal drag, wheel scroll, and arrow controls
+  // Hero showcase horizontal drag and wheel scroll
   const heroShowcase = document.getElementById('heroShowcase');
-  const showcasePrev = document.getElementById('showcasePrev');
-  const showcaseNext = document.getElementById('showcaseNext');
   let suppressLightboxClick = false;
 
   if (heroShowcase) {
@@ -127,16 +125,6 @@
     let startX = 0;
     let startScrollLeft = 0;
     let didDrag = false;
-
-    function updateShowcaseArrows() {
-      if (!showcasePrev || !showcaseNext) return;
-      const maxScroll = heroShowcase.scrollWidth - heroShowcase.clientWidth;
-      showcasePrev.classList.toggle('is-hidden', heroShowcase.scrollLeft <= 8);
-      showcaseNext.classList.toggle(
-        'is-hidden',
-        heroShowcase.scrollLeft >= maxScroll - 8
-      );
-    }
 
     heroShowcase.addEventListener('pointerdown', (e) => {
       if (e.pointerType !== 'mouse' || e.button !== 0) return;
@@ -188,30 +176,6 @@
       },
       { passive: false }
     );
-
-    if (showcasePrev) {
-      showcasePrev.addEventListener('click', () => {
-        heroShowcase.scrollBy({
-          left: -Math.max(320, heroShowcase.clientWidth * 0.65),
-          behavior: 'smooth',
-        });
-      });
-    }
-
-    if (showcaseNext) {
-      showcaseNext.addEventListener('click', () => {
-        heroShowcase.scrollBy({
-          left: Math.max(320, heroShowcase.clientWidth * 0.65),
-          behavior: 'smooth',
-        });
-      });
-    }
-
-    heroShowcase.addEventListener('scroll', updateShowcaseArrows, {
-      passive: true,
-    });
-    window.addEventListener('resize', updateShowcaseArrows);
-    updateShowcaseArrows();
   }
 
   document.querySelectorAll('[data-lightbox-src]').forEach((trigger) => {
